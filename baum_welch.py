@@ -282,7 +282,7 @@ def print_matrix(title, matrix, row_prefix, column_prefix):
     """Выводит матрицу с выровненными заголовками и столбцами."""
     row_names = [f"{row_prefix}{i}" for i in range(len(matrix))]
     column_names = [f"{column_prefix}{j}" for j in range(len(matrix[0]))]
-    formatted = [[f"{value:.8g}" for value in row] for row in matrix]
+    formatted = [[f"{value:.6f}" for value in row] for row in matrix]
 
     row_width = max(len(name) for name in row_names)
     column_widths = [

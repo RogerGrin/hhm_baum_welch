@@ -1,0 +1,12 @@
+metric,value
+accuracy,0.9646666666666667
+majority_baseline_accuracy,0.602
+log_likelihood,-2306.135010319024
+iterations,13
+n_restarts,8
+precision_state_0,0.9629629629629629
+recall_state_0,0.9789590254706534
+f1_state_0,0.9708951125755079
+precision_state_1,0.9673539518900344
+recall_state_1,0.9430485762144054
+f1_state_1,0.9550466497031384
