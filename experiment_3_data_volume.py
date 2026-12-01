@@ -48,7 +48,7 @@ def run_one_training(observations, seed, max_iter=120, tolerance=1e-5, n_restart
 
 
 def run_experiment():
-    lengths = [100, 300, 1000, 3000, 6000]
+    lengths = [100 * i for i in range(1, 60, 3)]
     repeats = 4
     n_restarts = 4
 
