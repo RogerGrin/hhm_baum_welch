@@ -12,7 +12,7 @@ from generator import generate_sequence
 
 TRUE_A = [[0.92, 0.08], [0.08, 0.92]]
 TRUE_PI = [0.5, 0.5]
-SEPARATION_LEVELS = [0.98, 0.90, 0.80, 0.70, 0.60, 0.50]
+SEPARATION_LEVELS = [0.98 - 0.02 * t for t in range(25)]
 
 
 def run_experiment():
