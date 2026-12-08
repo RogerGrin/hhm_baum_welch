@@ -14,7 +14,7 @@ from generator import generate_sequence
 TRUE_PI = [0.6, 0.4]
 TRUE_A = [[0.90, 0.10], [0.10, 0.90]]
 TRUE_B = [[0.85, 0.10, 0.05], [0.05, 0.15, 0.80]]
-LENGTHS = [200 * t for t in range(1, 50)]
+LENGTHS = [100, 250, 500, 1000, 2000, 4000]
 
 
 def train_best(observations, seed, n_restarts=3):
@@ -30,7 +30,7 @@ def train_best(observations, seed, n_restarts=3):
 def run_experiment():
     out = Path(__file__).resolve().parent / "results"
     out.mkdir(exist_ok=True)
-    repeats, restarts = 6, 4
+    repeats, restarts = 10, 4
     rows = []
     # Для каждого повтора генерируется одна длинная последовательность;
     # выборки меньшей длины являются её префиксами.

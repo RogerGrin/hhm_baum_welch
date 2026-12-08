@@ -12,13 +12,13 @@ from generator import generate_sequence
 
 TRUE_A = [[0.92, 0.08], [0.08, 0.92]]
 TRUE_PI = [0.5, 0.5]
-SEPARATION_LEVELS = [0.98 - 0.02 * t for t in range(25)]
+SEPARATION_LEVELS = [0.98, 0.90, 0.80, 0.70, 0.60, 0.50]
 
 
 def run_experiment():
     out = Path(__file__).resolve().parent / "results"
     out.mkdir(exist_ok=True)
-    length, repeats, restarts = 2500, 4, 3
+    length, repeats, restarts = 2500, 8, 3
     rows = []
 
     for p in SEPARATION_LEVELS:
